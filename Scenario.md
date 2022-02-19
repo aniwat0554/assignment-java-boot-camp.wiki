@@ -2,7 +2,7 @@
 
 ### Draft
 Whisky e-commerce
-1. An authenticated user named "aniwatsu" search for "johny walker" and got 5 whiskies and its brief description and picture and price
+1. An authenticated user named "aniwatsu" search for "Johny Walker" and got 5 whiskies and its brief description and picture and price
    * Johny Walker Blue Label
    * Johny Walker Black Label
    * Johny Walker Green Label

@@ -1,13 +1,14 @@
 # Success case scenario - Complete flow
 
 ### Draft
-1. An authenticated user named "aniwatsu" search for "whisky" and got 5 whiskies and its brief description and picture and price
-   * Hakushu
-   * Chita
-   * Dewar's
-   * JW Black labels
-   * Teacher's
-2. The user click on Teacher's as he is poor and can't afford a more expensive one which take him to the product's detail page which show
+Whisky e-commerce
+1. An authenticated user named "aniwatsu" search for "johny walker" and got 5 whiskies and its brief description and picture and price
+   * Johny Walker Blue Label
+   * Johny Walker Black Label
+   * Johny Walker Green Label
+   * Johny Walker Gold Label
+   * Johny Walker Red Label
+2. The user click on Red Label as he is poor and can't afford a more expensive one which take him to the product's detail page which show
    * Description
    * Reviews link
    * Taste profile
